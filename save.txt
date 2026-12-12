@@ -1,0 +1,13 @@
+best_meters=1817
+best_score=2012
+coins=88
+wins=0
+up_jumps=0
+up_hearts=0
+up_jetpack=0
+up_magnet=0
+up_star=0
+up_shield=0
+music_vol=1
+sfx_vol=1
+auto_jump=0
